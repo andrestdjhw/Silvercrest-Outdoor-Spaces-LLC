@@ -14,9 +14,10 @@
  * Launch checklist (brief, section 13): transactional SMTP + SPF/DKIM/DMARC on the corporate domain.
  */
 
-// TODO: corporate inbox not set up yet — notifications go to the WordPress admin email until then.
+// Same inbox EmailJS delivers to (SILVERCREST_EMAIL, functions.php), so the wp_mail fallback
+// lands in the same place.
 function silvercrest_form_recipient() {
-  return get_option('admin_email');
+  return SILVERCREST_EMAIL ? SILVERCREST_EMAIL : get_option('admin_email');
 }
 
 /** Options shown in the form — passed to React so PHP stays the single source. */

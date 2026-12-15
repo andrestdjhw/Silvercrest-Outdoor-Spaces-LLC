@@ -9,8 +9,9 @@ define('SILVERCREST_LOCATION', 'Las Vegas & Henderson, NV');
 // Silvercrest, this can be its name ("Silvercrest Outdoor Spaces, Las Vegas") to show its pin.
 define('SILVERCREST_MAP_QUERY', 'Las Vegas Valley, NV');
 
-// TODO: corporate email not purchased yet (questionnaire) — placeholder until confirmed.
-define('SILVERCREST_EMAIL', 'info@silvercrestoutdoorspaces.com');
+// Business email: shown across the site (topbar, footer, contact page) and the inbox that
+// receives consultation requests (EmailJS "Contact Us" template + the wp_mail fallback).
+define('SILVERCREST_EMAIL', 'info@silvercrestus.com');
 
 // Contact form email delivery (EmailJS, sent from the browser) — src/components/ContactForm.js.
 // These IDs and the public key are meant to be public. Each request is also stored in wp-admin
