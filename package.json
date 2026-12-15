@@ -1,8 +1,8 @@
 {
   "name": "silvercrest-outdoor-spaces",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "private": true,
+  "description": "WordPress theme for Silvercrest Outdoor Spaces LLC (Las Vegas & Henderson landscaping): React components + Tailwind CSS, built with @wordpress/scripts.",
   "scripts": {
     "preview": "npm-run-all --parallel sync wpstart tailwindwatch",
     "sync": "browser-sync start -p 'silvercrest-outdoor-spaces-llc.local' --files '**/*.php' 'build/*.js' 'build/*.css'",
@@ -11,12 +11,18 @@
     "wpstart": "wp-scripts start",
     "start": "npm-run-all --parallel wpstart tailwindwatch",
     "tailwindbuild": "tailwindcss -i ./src/index.css -o ./build/index.css --minify",
-    "tailwindwatch": "tailwindcss -i ./src/index.css -o ./build/index.css --watch --minify",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "tailwindwatch": "tailwindcss -i ./src/index.css -o ./build/index.css --watch --minify"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": [
+    "wordpress",
+    "theme",
+    "silvercrest",
+    "landscaping",
+    "tailwindcss",
+    "react"
+  ],
+  "author": "828 Marketing Solutions",
+  "license": "UNLICENSED",
   "devDependencies": {
     "@tailwindcss/cli": "^4.0.6",
     "@tailwindcss/typography": "^0.5.16",

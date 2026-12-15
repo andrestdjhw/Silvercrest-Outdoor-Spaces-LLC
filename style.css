@@ -1,7 +1,13 @@
 /*
   Theme Name: Silvercrest Outdoor Spaces
-  Description: Custom theme for Silvercrest Outdoor Spaces LLC.
+  Description: Custom theme for Silvercrest Outdoor Spaces LLC (formerly Mendoza Lawn Services) — landscape design, installation and care in Las Vegas and Henderson, Nevada. Built on the brand proposal by 828 Marketing Solutions: Frenchman Rust palette, Roboto, strata graphics. React (navbar, footer, contact form) + PHP templates with Tailwind CSS.
+  Author: 828 Marketing Solutions
   Version: 1.0.0
+  Requires at least: 6.5
+  Tested up to: 7.1
+  Requires PHP: 8.1
+  License: Proprietary — all rights reserved
+  Text Domain: silvercrest
 */
 
 /* WordPress only uses this file to recognize the theme. Styles live in src/index.css (Tailwind). */
